@@ -315,5 +315,44 @@
         <p>Ingeniería Mecánica | 2026</p>
     </footer>
 
+    
+<section id="intereses" style="padding:80px 10%; background:#0b1120; color:white;">
+    <h2 style="color:#55c7ff; font-size:32px; margin-bottom:15px;">
+        Mis áreas de interés
+    </h2>
+
+    <p style="color:#c3d1e2; margin-bottom:25px;">
+        Selecciona el área de Ingeniería Mecánica que más te interese.
+    </p>
+
+    <form onsubmit="event.preventDefault(); document.getElementById('mensaje-intereses').style.display='block';">
+        <label for="area">¿Qué área te interesa?</label>
+
+        <select id="area" required style="display:block; width:100%; max-width:450px; padding:12px; margin:12px 0 20px; border-radius:5px;">
+            <option value="">Selecciona una opción</option>
+            <option>Diseño CAD</option>
+            <option>Manufactura</option>
+            <option>Robótica</option>
+            <option>Ingeniería automotriz</option>
+        </select>
+
+        <label for="comentario">Comentario (opcional)</label>
+
+        <textarea id="comentario" placeholder="Escribe tu opinión..." style="display:block; width:100%; max-width:450px; min-height:100px; padding:12px; margin:12px 0 20px; border-radius:5px;"></textarea>
+
+        <button type="submit" style="padding:13px 24px; background:#168bd2; color:white; border:0; border-radius:5px; cursor:pointer;">
+            Enviar selección
+        </button>
+    </form>
+
+    <p id="mensaje-intereses" style="display:none; color:#55c7ff; margin-top:20px;">
+        ¡Gracias por participar! Función en desarrollo. Tus datos todavía no se guardan.
+    </p>
+
+    <p style="color:#8495aa; margin-top:20px; font-size:13px;">
+        Función en desarrollo. Esta vista previa todavía no almacena información.
+    </p>
+</section>
+
 </body>
 </html>
